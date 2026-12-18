@@ -41,8 +41,7 @@ void main() {
   });
 
   test('a small zigzag with steep teeth is spikes, not a platform', () {
-    // Cut from a ChatGPT drawing that used to read the zigzag as a line.
-    final r = detectFile('chatgpt_small_zigzag.jpg');
+    final r = detectFile('small_zigzag.jpg');
     expect(r.count(ShapeKind.zigzag), 1);
     expect(r.count(ShapeKind.line), 2);
     expect(r.count(ShapeKind.square), 1);
