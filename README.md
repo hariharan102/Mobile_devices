@@ -210,3 +210,8 @@ Built-in and saved levels use the same JSON format. Every `.json` file in
 `x` grows to the right and `y` grows downwards. Positions are centres, except
 for platforms, which run from (`x1`, `y1`) to (`x2`, `y2`). `spikes` and
 `boxes` are optional.
+
+## License
+
+MIT License, see [LICENSE](LICENSE). The app and its source code may be used for
+educational purposes.
