@@ -210,11 +210,3 @@ Built-in and saved levels use the same JSON format. Every `.json` file in
 `x` grows to the right and `y` grows downwards. Positions are centres, except
 for platforms, which run from (`x1`, `y1`) to (`x2`, `y2`). `spikes` and
 `boxes` are optional.
-
-## Known limitations
-
-- Detection depends on the drawing. Very faint lines, overlapping symbols or
-  lined paper can be misread; the labels on the photo show how each mark was
-  read.
-- The photo is not corrected for perspective, so take it from directly above.
-- Best times and coins are kept only until the app is closed.
