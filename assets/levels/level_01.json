@@ -1,0 +1,20 @@
+{
+  "id": "level_01",
+  "name": "First Steps",
+  "world": { "width": 1600, "height": 900 },
+  "player": { "jumpHeight": 180, "jumpDistance": 260, "speed": 220 },
+  "start": { "x": 120, "y": 700 },
+  "goal": { "x": 1460, "y": 660 },
+  "platforms": [
+    { "x1": 60, "y1": 760, "x2": 520, "y2": 760, "thickness": 14 },
+    { "x1": 640, "y1": 760, "x2": 1000, "y2": 760, "thickness": 14 },
+    { "x1": 1120, "y1": 700, "x2": 1560, "y2": 700, "thickness": 14 }
+  ],
+  "coins": [
+    { "x": 300, "y": 728, "radius": 16 },
+    { "x": 580, "y": 615, "radius": 16 },
+    { "x": 820, "y": 728, "radius": 16 },
+    { "x": 1060, "y": 600, "radius": 16 },
+    { "x": 1300, "y": 668, "radius": 16 }
+  ]
+}

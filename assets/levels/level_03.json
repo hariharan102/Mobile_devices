@@ -1,0 +1,22 @@
+{
+  "id": "level_03",
+  "name": "Stairway",
+  "world": { "width": 1600, "height": 900 },
+  "player": { "jumpHeight": 180, "jumpDistance": 260, "speed": 220 },
+  "start": { "x": 120, "y": 740 },
+  "goal": { "x": 1480, "y": 440 },
+  "platforms": [
+    { "x1": 60, "y1": 800, "x2": 340, "y2": 800, "thickness": 14 },
+    { "x1": 460, "y1": 720, "x2": 640, "y2": 720, "thickness": 14 },
+    { "x1": 760, "y1": 640, "x2": 940, "y2": 640, "thickness": 14 },
+    { "x1": 1060, "y1": 560, "x2": 1240, "y2": 560, "thickness": 14 },
+    { "x1": 1360, "y1": 480, "x2": 1560, "y2": 480, "thickness": 14 }
+  ],
+  "coins": [
+    { "x": 200, "y": 768, "radius": 16 },
+    { "x": 550, "y": 688, "radius": 16 },
+    { "x": 850, "y": 608, "radius": 16 },
+    { "x": 1150, "y": 528, "radius": 16 },
+    { "x": 1300, "y": 410, "radius": 16 }
+  ]
+}

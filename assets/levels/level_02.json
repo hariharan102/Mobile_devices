@@ -1,0 +1,20 @@
+{
+  "id": "level_02",
+  "name": "Over the Gap",
+  "world": { "width": 1600, "height": 900 },
+  "player": { "jumpHeight": 180, "jumpDistance": 260, "speed": 220 },
+  "start": { "x": 120, "y": 720 },
+  "goal": { "x": 1470, "y": 640 },
+  "platforms": [
+    { "x1": 60, "y1": 780, "x2": 460, "y2": 780, "thickness": 14 },
+    { "x1": 680, "y1": 780, "x2": 1000, "y2": 780, "thickness": 14 },
+    { "x1": 1150, "y1": 680, "x2": 1560, "y2": 680, "thickness": 14 }
+  ],
+  "coins": [
+    { "x": 260, "y": 748, "radius": 16 },
+    { "x": 570, "y": 590, "radius": 16 },
+    { "x": 840, "y": 748, "radius": 16 },
+    { "x": 1075, "y": 610, "radius": 16 },
+    { "x": 1320, "y": 648, "radius": 16 }
+  ]
+}

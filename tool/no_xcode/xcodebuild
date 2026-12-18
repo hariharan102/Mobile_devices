@@ -1,0 +1,19 @@
+#!/bin/sh
+# Stand-in for `xcodebuild` when only the Command Line Tools are installed.
+# OpenCV's CMake toolchain asks xcodebuild three questions while building the
+# macOS library for `flutter test`; the Command Line Tools can answer them all.
+# Used only by tool/test.sh (it puts this folder first on PATH). If real Xcode
+# is selected, defer to it.
+if [ -x "$(xcode-select -p)/usr/bin/xcodebuild" ]; then
+  exec "$(xcode-select -p)/usr/bin/xcodebuild" "$@"
+fi
+case "$*" in
+  "-version")
+    echo "Xcode 27.2"; echo "Build version CommandLineTools" ;;
+  "-version -sdk "*" Path")
+    xcrun --sdk macosx --show-sdk-path ;;
+  "-sdk "*" -version SDKVersion")
+    xcrun --sdk macosx --show-sdk-version ;;
+  *)
+    echo "tool/no_xcode/xcodebuild: unsupported: $*" >&2; exit 1 ;;
+esac

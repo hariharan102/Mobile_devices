@@ -1,0 +1,28 @@
+{
+  "id": "level_05",
+  "name": "Crate Climb",
+  "world": { "width": 1800, "height": 900 },
+  "player": { "jumpHeight": 180, "jumpDistance": 260, "speed": 220 },
+  "start": { "x": 120, "y": 720 },
+  "goal": { "x": 1660, "y": 420 },
+  "platforms": [
+    { "x1": 60, "y1": 780, "x2": 1100, "y2": 780, "thickness": 14 },
+    { "x1": 1300, "y1": 480, "x2": 1740, "y2": 480, "thickness": 14 }
+  ],
+  "coins": [
+    { "x": 420, "y": 620, "radius": 16 },
+    { "x": 820, "y": 520, "radius": 16 },
+    { "x": 1200, "y": 400, "radius": 16 }
+  ],
+  "boxes": [
+    { "x": 420, "y": 733, "width": 80, "height": 80 },
+    { "x": 820, "y": 733, "width": 80, "height": 80 },
+    { "x": 820, "y": 653, "width": 80, "height": 80 },
+    { "x": 1020, "y": 653, "width": 80, "height": 80 },
+    { "x": 1020, "y": 573, "width": 80, "height": 80 }
+  ],
+  "spikes": [
+    { "x": 620, "y": 755, "width": 120, "height": 36 },
+    { "x": 920, "y": 755, "width": 120, "height": 36 }
+  ]
+}

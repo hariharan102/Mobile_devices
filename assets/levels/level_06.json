@@ -1,0 +1,29 @@
+{
+  "id": "level_06",
+  "name": "The Gauntlet",
+  "world": { "width": 2200, "height": 900 },
+  "player": { "jumpHeight": 180, "jumpDistance": 260, "speed": 220 },
+  "start": { "x": 110, "y": 620 },
+  "goal": { "x": 2080, "y": 300 },
+  "platforms": [
+    { "x1": 60, "y1": 680, "x2": 400, "y2": 680, "thickness": 14 },
+    { "x1": 580, "y1": 680, "x2": 900, "y2": 680, "thickness": 14 },
+    { "x1": 1060, "y1": 600, "x2": 1300, "y2": 520, "thickness": 14 },
+    { "x1": 1460, "y1": 520, "x2": 1760, "y2": 520, "thickness": 14 },
+    { "x1": 1900, "y1": 360, "x2": 2150, "y2": 360, "thickness": 14 }
+  ],
+  "coins": [
+    { "x": 490, "y": 560, "radius": 16 },
+    { "x": 740, "y": 560, "radius": 16 },
+    { "x": 1380, "y": 420, "radius": 16 },
+    { "x": 1830, "y": 330, "radius": 16 }
+  ],
+  "spikes": [
+    { "x": 740, "y": 655, "width": 100, "height": 36 },
+    { "x": 1610, "y": 495, "width": 120, "height": 36 },
+    { "x": 1100, "y": 860, "width": 2200, "height": 40 }
+  ],
+  "boxes": [
+    { "x": 1720, "y": 473, "width": 80, "height": 80 }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "child_1.jpg": {
+    "line": 4,
+    "circle": 8,
+    "triangle": 1,
+    "cross": 1,
+    "zigzag": 1,
+    "square": 1
+  },
+  "child_2.jpg": {
+    "line": 4,
+    "circle": 8,
+    "triangle": 1,
+    "cross": 1,
+    "zigzag": 1,
+    "square": 1
+  },
+  "child_3.jpg": {
+    "line": 4,
+    "circle": 8,
+    "triangle": 1,
+    "cross": 1,
+    "zigzag": 1,
+    "square": 1
+  },
+  "child_4.jpg": {
+    "line": 4,
+    "circle": 8,
+    "triangle": 1,
+    "cross": 1,
+    "zigzag": 1,
+    "square": 1
+  },
+  "child_5.jpg": {
+    "line": 4,
+    "circle": 8,
+    "triangle": 1,
+    "cross": 1,
+    "zigzag": 1,
+    "square": 1
+  },
+  "child_6.jpg": {
+    "line": 4,
+    "circle": 8,
+    "triangle": 1,
+    "cross": 1,
+    "zigzag": 1,
+    "square": 1
+  },
+  "child_b1.jpg": {
+    "line": 3,
+    "circle": 6,
+    "triangle": 1,
+    "cross": 1,
+    "zigzag": 2,
+    "square": 1
+  },
+  "child_b2.jpg": {
+    "line": 3,
+    "circle": 6,
+    "triangle": 1,
+    "cross": 1,
+    "zigzag": 2,
+    "square": 1
+  },
+  "child_b3.jpg": {
+    "line": 3,
+    "circle": 6,
+    "triangle": 1,
+    "cross": 1,
+    "zigzag": 2,
+    "square": 1
+  },
+  "child_b4.jpg": {
+    "line": 3,
+    "circle": 6,
+    "triangle": 1,
+    "cross": 1,
+    "zigzag": 2,
+    "square": 1
+  },
+  "child_b5.jpg": {
+    "line": 3,
+    "circle": 6,
+    "triangle": 1,
+    "cross": 1,
+    "zigzag": 2,
+    "square": 1
+  },
+  "child_b6.jpg": {
+    "line": 3,
+    "circle": 6,
+    "triangle": 1,
+    "cross": 1,
+    "zigzag": 2,
+    "square": 1
+  },
+  "child_c1.jpg": {
+    "line": 1,
+    "circle": 0,
+    "triangle": 0,
+    "cross": 1,
+    "zigzag": 0,
+    "square": 0
+  },
+  "child_c2.jpg": {
+    "line": 1,
+    "circle": 0,
+    "triangle": 1,
+    "cross": 1,
+    "zigzag": 0,
+    "square": 0
+  },
+  "child_c3.jpg": {
+    "line": 1,
+    "circle": 0,
+    "triangle": 1,
+    "cross": 1,
+    "zigzag": 0,
+    "square": 0
+  },
+  "child_c4.jpg": {
+    "line": 1,
+    "circle": 0,
+    "triangle": 0,
+    "cross": 1,
+    "zigzag": 0,
+    "square": 0
+  },
+  "child_d1.jpg": {
+    "line": 3,
+    "circle": 2,
+    "triangle": 1,
+    "cross": 1,
+    "zigzag": 1,
+    "square": 1
+  },
+  "child_d2.jpg": {
+    "line": 3,
+    "circle": 2,
+    "triangle": 1,
+    "cross": 1,
+    "zigzag": 1,
+    "square": 1
+  },
+  "child_d3.jpg": {
+    "line": 3,
+    "circle": 2,
+    "triangle": 1,
+    "cross": 1,
+    "zigzag": 1,
+    "square": 1
+  },
+  "child_d4.jpg": {
+    "line": 3,
+    "circle": 2,
+    "triangle": 1,
+    "cross": 1,
+    "zigzag": 1,
+    "square": 1
+  }
+}

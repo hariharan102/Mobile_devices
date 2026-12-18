@@ -1,0 +1,40 @@
+name: sketchquest
+description: "SketchQuest - draw a level on paper, play it as a platformer."
+publish_to: 'none'
+
+version: 0.1.0+9
+
+environment:
+  sdk: ^3.13.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flame: ^1.38.2
+  google_fonts: ^9.0.0
+  image_picker: ^1.2.4
+  path_provider: ^2.1.6
+  dartcv4: ^2.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/levels/
+
+# OpenCV (dartcv4) is compiled by a build hook. On the Mac it defaults to
+# Xcode's CMake generator; Ninja needs only the Command Line Tools, so the
+# automated tests (`flutter test`) also run when Xcode is not installed.
+# This affects only the macOS host build, not the iOS app.
+hooks:
+  user_defines:
+    dartcv4:
+      macos:
+        generator: Ninja
